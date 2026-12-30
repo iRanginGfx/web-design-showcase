@@ -1,6 +1,6 @@
 # Web Design Showcase | RanginGFX
 
-[![Live agency website](https://img.shields.io/badge/RanginGFX-Website-6344ed)](https://rangingfx.com)
+[![Live agency website](https://img.shields.io/badge/RanginGfx-Website-6344ed)](https://rangingfx.com)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 A responsive, accessible agency landing page **concept** built by **RanginGFX** to demonstrate frontend design and development. The fictional brand **Northstar Studio** and portfolio concepts are not client projects.
